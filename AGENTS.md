@@ -25,8 +25,13 @@ Recriar tab-news utilizando IA pro curso do Deschamps
 - `npm run dev`: servidor de desenvolvimento.
 - `npm run build`: build de produção.
 - `npm run start`: serve o build de produção.
+- `npm run lint`: roda o ESLint (flat config em `eslint.config.mjs`, com `eslint-config-next/core-web-vitals`). Desde o Next.js 16 não existe mais `next lint` e o `next build` não roda o lint.
+- `npm run format`: formata o projeto com o Prettier (configuração padrão em `.prettierrc.json`).
+- `npm run format:check`: só verifica a formatação, sem alterar arquivos.
 
-Não há testes nem linter configurados ainda.
+O ESLint cuida da qualidade do código e o Prettier da formatação; `eslint-config-prettier` desliga as regras do ESLint que conflitariam com ele. Rode `npm run format` e `npm run lint` antes de commitar.
+
+Não há testes configurados ainda.
 
 # Estrutura
 

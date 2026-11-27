@@ -1,0 +1,9 @@
+# O Prettier já ignora o que está no .gitignore.
+
+# Arquivos gerados automaticamente
+package-lock.json
+skills-lock.json
+
+# Ferramentas locais (agentes/skills), fora do código da aplicação
+.agents/
+.claude/
